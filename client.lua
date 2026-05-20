@@ -1,3 +1,7 @@
+local Config = {
+    Style = 'default'
+}
+
 local properties = nil
 
 AddEventHandler('onResourceStart', function(resourceName)
